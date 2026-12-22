@@ -1,0 +1,18 @@
+{
+  "name": "ajithelpline",
+  "version": "1.0.0",
+  "description": "it sontains the backend connected to the bot",
+  "license": "ISC",
+  "author": "ajjappa",
+  "type": "commonjs",
+  "main": "bot.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@google/genai": "^3.12.0",
+    "dotenv": "^18.0.10",
+    "env": "^0.0.2",
+    "telegraf": "^4.16.3"
+  }
+}
